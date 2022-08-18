@@ -25,7 +25,7 @@ Things to note:
  - You can also infact, add multiple hats in the same mod, just put another unique sprite ID under the other one.
 
 4. Set up the naming in your English.txt
-Your dialogue ID should begin be `HATELINE_HAT_HATNAME` with HATNAME being the name you put after `hateline_`in your xml file.
+Your dialogue ID should begin be `HATELINE_HAT_HATNAME` with HATNAME being the name you put after `hateline_` in your xml file.
 
 5. Start up the game and have fun!
 This is my personal favorite step :>
